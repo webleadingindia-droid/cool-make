@@ -11,6 +11,10 @@ npm run dev
 
 Browser mein kholo: http://localhost:3000
 
+## Design
+
+Page ek popup card ki tarah dikhta hai (gradient background ke upar). X dabane ya Esc dabane par popup band hota hai aur neeche "Get notified" button aata hai jo dobara kholta hai.
+
 ## Content badalna
 
 Sab kuch `lib/config.js` mein hai: brand name, headline, launch date, social links, contact email.

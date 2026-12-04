@@ -1,19 +1,21 @@
 import Countdown from "@/components/Countdown";
 import NotifyForm from "@/components/NotifyForm";
+import Popup from "@/components/Popup";
 import { siteConfig } from "@/lib/config";
 
 export default function Home() {
   return (
-    <main className="page">
-      <header className="top">
-        <span className="brand">{siteConfig.brand}</span>
-        <a className="contact" href={`mailto:${siteConfig.contactEmail}`}>
-          {siteConfig.contactEmail}
-        </a>
-      </header>
+    <main className="stage">
+      <div className="bg-word" aria-hidden="true">
+        {siteConfig.brand}
+      </div>
 
-      <section className="hero">
-        <h1>{siteConfig.headline}</h1>
+      <Popup
+        brand={siteConfig.brand}
+        status={siteConfig.status}
+        reopenLabel={siteConfig.reopenLabel}
+      >
+        <h1 id="popup-title">{siteConfig.headline}</h1>
         <p className="lead">{siteConfig.subheadline}</p>
 
         <Countdown
@@ -26,20 +28,18 @@ export default function Home() {
           button={siteConfig.form.button}
           success={siteConfig.form.success}
         />
-      </section>
 
-      <footer className="bottom">
-        <span>
-          &copy; {new Date().getFullYear()} {siteConfig.brand}
-        </span>
-        <nav aria-label="Social links">
-          {siteConfig.socials.map((s) => (
-            <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer">
-              {s.label}
-            </a>
-          ))}
-        </nav>
-      </footer>
+        <footer className="popup-foot">
+          <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>
+          <nav aria-label="Social links">
+            {siteConfig.socials.map((s) => (
+              <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer">
+                {s.label}
+              </a>
+            ))}
+          </nav>
+        </footer>
+      </Popup>
     </main>
   );
 }
