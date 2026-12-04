@@ -1,0 +1,249 @@
+:root {
+  --paper: #e9eef6;
+  --ink: #14213d;
+  --ink-soft: #4a5775;
+  --cobalt: #2740ff;
+  --cobalt-dark: #1a2ed1;
+  --line: #c4cee0;
+  --error: #b3261e;
+  --ok: #17663a;
+  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cobalt);
+  outline-offset: 3px;
+}
+
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.top,
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.contact,
+.bottom a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.contact:hover,
+.bottom a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(2.5rem, 8vw, 5rem) 0;
+}
+
+h1 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2.5rem, 7vw, 5.25rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin: 0 0 1.25rem;
+  max-width: 14ch;
+}
+
+.lead {
+  color: var(--ink-soft);
+  max-width: 52ch;
+  margin: 0 0 clamp(2rem, 6vw, 3.5rem);
+}
+
+/* Countdown: the one big moment on the page */
+.countdown {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(1rem, 3.5vw, 3rem);
+  margin-bottom: clamp(2rem, 6vw, 3.5rem);
+  padding-bottom: clamp(1.5rem, 4vw, 2.25rem);
+  border-bottom: 2px solid var(--ink);
+}
+
+.unit {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.digits {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2.75rem, 11vw, 8.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.unit:last-child .digits {
+  color: var(--cobalt);
+}
+
+.unit-label {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.launched {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2rem, 6vw, 4rem);
+  margin: 0 0 2.5rem;
+  color: var(--cobalt);
+}
+
+/* Form */
+.notify {
+  max-width: 520px;
+}
+
+.notify form {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.notify input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  padding: 0.9rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.notify input::placeholder {
+  color: #7d88a3;
+}
+
+.notify button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.9rem 1.4rem;
+  border: 2px solid var(--cobalt);
+  border-radius: 6px;
+  background: var(--cobalt);
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.notify button:hover:not(:disabled) {
+  background: var(--cobalt-dark);
+  border-color: var(--cobalt-dark);
+}
+
+.notify button:disabled,
+.notify input:disabled {
+  opacity: 0.65;
+  cursor: progress;
+}
+
+.form-message {
+  min-height: 1.6em;
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+}
+
+.form-message.error {
+  color: var(--error);
+}
+
+.form-message.success {
+  color: var(--ok);
+}
+
+.bottom {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.bottom nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+@media (max-width: 520px) {
+  .notify form {
+    flex-direction: column;
+  }
+  .notify button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
