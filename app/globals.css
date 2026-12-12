@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-ink antialiased; }
+
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-300; }
+  .btn-primary { @apply btn bg-accent text-white shadow-glow hover:-translate-y-0.5 hover:bg-accent-dark; }
+  .btn-teal { @apply btn bg-brand text-white hover:-translate-y-0.5 hover:bg-[#0a6f65]; }
+  .btn-ghost { @apply btn border border-white/30 text-white hover:bg-white/10; }
+  .btn-outline { @apply btn border border-navy/25 text-navy hover:border-brand hover:text-brand; }
+  .eyebrow { @apply mb-3 inline-block text-xs font-bold uppercase tracking-[0.2em] text-brand; }
+  .on-dark .eyebrow, .eyebrow-dark { @apply text-brand-bright; }
+  .h2 { @apply text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-[2.6rem]; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
