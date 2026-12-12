@@ -18,7 +18,7 @@ export default function Industries() {
                 <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-white text-brand shadow-sm transition group-hover:bg-brand group-hover:text-white"><Icon name={ind.icon} size={26} /></span>
                 <div>
                   <h3 className="font-bold">{ind.name}</h3>
-                  <p className="mt-1 text-sm text-muted">{ind.text}</p>
+                  <p className="mt-1 text-sm text-muted">{ind.short}</p>
                 </div>
               </div>
             </Reveal>
