@@ -1,10 +1,13 @@
 import type { MetadataRoute } from "next";
-import { SITE } from "@/data/site";
-import { services } from "@/data/services";
-import { industries } from "@/data/industries";
+import { getSettings, getServices, getIndustries } from "@/lib/content";
+import { siteUrl } from "@/lib/site";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 3600;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const [{ general }, services, industries] = await Promise.all([getSettings(), getServices(), getIndustries()]);
+  const base = siteUrl(general);
   const pages = ["", "/about", "/services", "/industries", "/projects", "/gallery", "/faq", "/contact", "/privacy-policy", "/terms-and-conditions"];
   const paths = [...pages, ...services.map((s) => `/services/${s.slug}`), ...industries.map((i) => `/industries/${i.slug}`)];
-  return paths.map((p) => ({ url: `${SITE.url}${p}`, lastModified: new Date(), priority: p === "" ? 1 : p.split("/").length > 2 ? 0.7 : 0.8 }));
+  return paths.map((p) => ({ url: `${base}${p}`, lastModified: new Date(), priority: p === "" ? 1 : p.split("/").length > 2 ? 0.7 : 0.8 }));
 }

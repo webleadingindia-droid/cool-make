@@ -2,9 +2,9 @@
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import { X, ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
-import { galleryImages } from "@/data/projects";
+import type { GalleryImage } from "@/lib/types";
 
-export default function GalleryGrid() {
+export default function GalleryGrid({ galleryImages }: { galleryImages: GalleryImage[] }) {
   const [idx, setIdx] = useState<number | null>(null);
   const n = galleryImages.length;
   const close = useCallback(() => setIdx(null), []);
@@ -21,9 +21,10 @@ export default function GalleryGrid() {
 
   return (
     <div>
+      {n === 0 && <p className="text-center text-white/60">Gallery will be updated soon.</p>}
         <div className="columns-1 gap-5 sm:columns-2 lg:columns-3 xl:columns-4">
           {galleryImages.map((g, i) => (
-            <button key={g.src} type="button" onClick={() => setIdx(i)} aria-label={`Open image: ${g.alt}`}
+            <button key={g.id || g.src + i} type="button" onClick={() => setIdx(i)} aria-label={`Open image: ${g.alt}`}
               className={`group relative mb-5 block w-full overflow-hidden rounded-2xl ${g.h}`}>
               <Image src={g.src} alt={g.alt} fill sizes="(min-width:1024px) 300px, 50vw" className="object-cover transition duration-500 group-hover:scale-105" />
               <span className="absolute inset-0 grid place-items-center bg-navy/50 opacity-0 transition group-hover:opacity-100"><ZoomIn aria-hidden="true" /></span>

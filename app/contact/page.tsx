@@ -2,17 +2,19 @@ import type { Metadata } from "next";
 import PageShell from "@/components/PageShell";
 import PageHero from "@/components/PageHero";
 import ContactSection from "@/components/ContactSection";
+import { getSettings, getServices } from "@/lib/content";
 
-export const metadata: Metadata = {
-  title: "Contact COLD MAKE | Get a Quote for Refrigeration & Cooling",
-  description: "Contact COLD MAKE for cold storage, industrial refrigeration, HVAC and cooling solutions. Call +91 95405 41878, email or send an enquiry.",
-  alternates: { canonical: "/contact" },
-};
-export default function ContactPage() {
+export async function generateMetadata(): Promise<Metadata> {
+  const { page_contact: p } = await getSettings();
+  return { title: p.metaTitle, description: p.metaDescription, alternates: { canonical: "/contact" } };
+}
+
+export default async function ContactPage() {
+  const [{ page_contact: p, general }, services] = await Promise.all([getSettings(), getServices()]);
   return (
     <PageShell>
-      <PageHero eyebrow="Contact" title="Let's Discuss Your Project" text="Share your refrigeration and cooling requirements and our team will get back to you." crumbs={[{ label: "Contact" }]} />
-      <ContactSection />
+      <PageHero eyebrow={p.eyebrow} title={p.title} text={p.text} crumbs={[{ label: "Contact" }]} />
+      <ContactSection general={general} content={p} services={services.map((s) => ({ slug: s.slug, title: s.title }))} />
     </PageShell>
   );
 }

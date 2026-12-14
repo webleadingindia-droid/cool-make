@@ -1,6 +1,6 @@
 # COLD MAKE – Industrial Refrigeration Website
 
-Next.js (App Router) + React + TypeScript + Tailwind CSS + Lucide icons. Frontend only: no backend, database or API.
+Next.js (App Router) + React + TypeScript + Tailwind CSS + Lucide icons. Content is dynamic via Supabase + a built-in admin panel at `/admin`. See **SETUP-HINDI.md** for setup.
 
 ## Run on Windows (or macOS/Linux)
 
@@ -23,15 +23,7 @@ Home, About, Services (+ 12 detailed service pages), Industries (+ 9 industry pa
 
 ## Edit content
 
-| What | Where |
-| --- | --- |
-| Phone, email, WhatsApp, site URL (set `url` to your real domain before launch) | `data/site.ts` |
-| Service page content (SEO titles, descriptions, text, FAQs) | `data/services-a.ts`, `data/services-b.ts` |
-| Industry pages | `data/industries.ts` |
-| Projects and gallery | `data/projects.ts` |
-| Site FAQs | `data/faqs.ts` |
-| Testimonials (currently marked SAMPLE) | `components/Testimonials.tsx` |
-| Colors | `tailwind.config.ts` |
+Use the admin panel (`/admin`). `data/*.ts` and `lib/defaults.ts` are only fallback/seed content used when Supabase is not configured.
 
 ## Images
 
@@ -39,7 +31,7 @@ The bundled images in `public/images/*.svg` are original illustrations generated
 
 ## Enquiry form
 
-No server. "Send Enquiry" opens the visitor's email app addressed to omrefrigeration.sales@gmail.com; "Enquire on WhatsApp" opens WhatsApp chat with +91 95405 41878. Required fields are validated first.
+Saved to the Supabase `enquiries` table via `/api/enquiry` (honeypot + rate limit) and visible in `/admin/enquiries`. WhatsApp button opens WhatsApp with the enquiry pre-filled.
 
 ## Structure
 

@@ -1,32 +1,37 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/manrope";
 import "./globals.css";
-import { SITE } from "@/data/site";
+import { getSettings } from "@/lib/content";
+import { siteUrl } from "@/lib/site";
 
-const title = "Cold Make | Industrial Refrigeration, Cold Storage & HVAC Solutions";
-const description = "Cold Make provides cold storage, industrial refrigeration, commercial cooling, HVAC installation, and maintenance solutions for businesses and industries.";
+export async function generateMetadata(): Promise<Metadata> {
+  const { seo, general } = await getSettings();
+  return {
+    metadataBase: new URL(siteUrl(general)),
+    title: seo.title,
+    description: seo.description,
+    alternates: { canonical: "/" },
+    openGraph: { title: seo.title, description: seo.description, url: "/", siteName: general.name, type: "website", images: [{ url: seo.ogImage, width: 1200, height: 1170, alt: general.name }] },
+    twitter: { card: "summary_large_image", title: seo.title, description: seo.description, images: [seo.ogImage] },
+  };
+}
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-  title,
-  description,
-  alternates: { canonical: "/" }, // placeholder canonical: update SITE.url in data/site.ts
-  openGraph: { title, description, url: "/", siteName: "COLD MAKE", type: "website", images: [{ url: "/images/hero.jpg", width: 1200, height: 1170, alt: "COLD MAKE cold storage" }] },
-  twitter: { card: "summary_large_image", title, description, images: ["/images/hero.jpg"] },
-};
-export const viewport: Viewport = { themeColor: "#062C30", width: "device-width", initialScale: 1 };
+export async function generateViewport(): Promise<Viewport> {
+  const { seo } = await getSettings();
+  return { themeColor: seo.themeColor, width: "device-width", initialScale: 1 };
+}
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  name: "COLD MAKE",
-  description,
-  telephone: SITE.phone,
-  email: SITE.email,
-  url: SITE.url,
-};
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const { seo, general } = await getSettings();
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: general.name,
+    description: seo.description,
+    telephone: general.phone,
+    email: general.email,
+    url: siteUrl(general),
+  };
   return (
     <html lang="en">
       <body className="font-sans">

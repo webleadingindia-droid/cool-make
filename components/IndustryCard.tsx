@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import type { Industry } from "@/data/industries";
+import type { Industry } from "@/lib/types";
 import Icon from "./Icon";
 
 export default function IndustryCard({ ind }: { ind: Industry }) {
