@@ -32,7 +32,6 @@ export default async function ServicesPage() {
             {core.map((s, i) => (<Reveal key={s.slug} delay={(i % 3) * 80}><ServiceCard s={s} /></Reveal>))}
           </div>
           {addons.length > 0 && (<>
-            <h2 className="mt-20 text-center text-3xl font-extrabold">Add On Services</h2>
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {addons.map((s, i) => (<Reveal key={s.slug} delay={(i % 3) * 80}><ServiceCard s={s} /></Reveal>))}
             </div>
