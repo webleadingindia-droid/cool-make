@@ -24,7 +24,7 @@ export default function Header({ general, nav }: { general: Settings["general"];
 
   return (
     <header className={`fixed inset-x-0 top-0 z-50 transition duration-300 ${scrolled || open ? "bg-navy/95 shadow-lg backdrop-blur" : "bg-transparent"}`}>
-      <div className="container-x flex h-[72px] items-center justify-between">
+      <div className="container-x flex h-[80px] items-center justify-between">
         <Link href="/" aria-label={`${general.name} home`}><Logo src={general.logo} alt={general.name} /></Link>
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
           {nav.map((n) => (
@@ -40,7 +40,7 @@ export default function Header({ general, nav }: { general: Settings["general"];
         </button>
       </div>
       {open && (
-        <div className="container-x max-h-[calc(100vh-72px)] overflow-y-auto pb-8 lg:hidden">
+        <div className="container-x max-h-[calc(100vh-80px)] overflow-y-auto pb-8 lg:hidden">
           <nav aria-label="Mobile" className="flex flex-col">
             {nav.map((n) => (
               <Link key={n.href} href={n.href} className={`border-b border-white/10 py-4 text-lg font-semibold ${isActive(n.href) ? "text-brand-bright" : "text-white"}`}>{n.label}</Link>

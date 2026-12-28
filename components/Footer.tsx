@@ -8,7 +8,7 @@ export default function Footer({ general, footer }: { general: Settings["general
   return (
     <footer className="bg-[#041f22] pt-16 text-white/70">
       <div className="container-x grid gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-4">
-        <div><Link href="/" aria-label={`${general.name} home`}><Logo src={general.logo} alt={general.name} /></Link><p className="mt-5 text-sm leading-relaxed">{footer.description}</p></div>
+        <div><Link href="/" aria-label={`${general.name} home`}><Logo src={general.logo} alt={general.name} full /></Link><p className="mt-5 text-sm leading-relaxed">{footer.description}</p></div>
         <div><h3 className="mb-4 font-bold text-white">Quick Links</h3><ul className="space-y-2.5 text-sm">{footer.quickLinks.map((l) => <li key={l.label + l.href}><Link href={l.href} className="transition hover:text-brand-bright">{l.label}</Link></li>)}</ul></div>
         <div><h3 className="mb-4 font-bold text-white">Our Services</h3><ul className="space-y-2.5 text-sm">{footer.serviceLinks.map((l) => <li key={l.label + l.href}><Link href={l.href} className="transition hover:text-brand-bright">{l.label}</Link></li>)}</ul></div>
         <div><h3 className="mb-4 font-bold text-white">Contact Information</h3>
