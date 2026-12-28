@@ -132,14 +132,14 @@ export const DEFAULT_SETTINGS: Settings = {
   page_industries: {
     metaTitle: "Industrial Refrigeration & Cold Storage by Industry | COLD MAKE",
     metaDescription:
-      "COLD MAKE supports ice cream, meat and poultry, seafood, dairy, mushroom, fruit and vegetable, banana, flower, potato, frozen food, seed and ready-to-cook food businesses with cold storage and refrigeration.",
+      "COLD MAKE supports food processing, pharmaceutical, dairy, hospitality, restaurants, retail, cold storage, logistics and manufacturing with refrigeration and cooling solutions.",
     eyebrow: "Industries",
     title: "Refrigeration & Cold Storage Solutions by Industry",
     text: "Cooling and refrigeration support across a wide range of business sectors.",
     extra: [
       {
         h: "Cooling designed around your industry",
-        p: "A dairy, a mushroom farm and a seafood unit all need cooling, but not the same cooling. Temperature range, humidity, product load, door openings and running hours change the choice of cold room panels, compressors, evaporators and controls.\n\nCOLD MAKE discusses cold storage, cold room installation, industrial chillers, commercial refrigeration and annual maintenance for food processing, pharmaceutical, dairy, hospitality, retail, warehousing, logistics and manufacturing businesses.",
+        p: "A dairy, a pharmacy store and a manufacturing plant all need cooling, but not the same cooling. Temperature range, humidity, product load, door openings and running hours change the choice of cold room panels, compressors, evaporators and controls.\n\nCOLD MAKE discusses cold storage, cold room installation, industrial chillers, commercial refrigeration and annual maintenance for food processing, pharmaceutical, dairy, hospitality, retail, warehousing, logistics and manufacturing businesses.",
       },
       {
         h: "What to share for a quotation",
