@@ -8,6 +8,7 @@ import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
 import { getSettings, getServices } from "@/lib/content";
 import { siteUrl } from "@/lib/site";
+import { servicesAddon } from "@/data/services-addon";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { page_services: p } = await getSettings();
@@ -17,6 +18,9 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ServicesPage() {
   const [{ page_services: p, process, general }, services] = await Promise.all([getSettings(), getServices()]);
   const base = siteUrl(general);
+  const addonSlugs = new Set(servicesAddon.map((s) => s.slug));
+  const core = services.filter((s) => !addonSlugs.has(s.slug));
+  const addons = services.filter((s) => addonSlugs.has(s.slug));
   return (
     <PageShell>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", itemListElement: services.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.title, url: `${base}/services/${s.slug}` })) }} />
@@ -25,8 +29,14 @@ export default async function ServicesPage() {
         <div className="container-x">
           {p.intro && <div className="mx-auto max-w-3xl text-center text-muted"><p>{p.intro}</p></div>}
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((s, i) => (<Reveal key={s.slug} delay={(i % 3) * 80}><ServiceCard s={s} /></Reveal>))}
+            {core.map((s, i) => (<Reveal key={s.slug} delay={(i % 3) * 80}><ServiceCard s={s} /></Reveal>))}
           </div>
+          {addons.length > 0 && (<>
+            <h2 className="mt-20 text-center text-3xl font-extrabold">Add On Services</h2>
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {addons.map((s, i) => (<Reveal key={s.slug} delay={(i % 3) * 80}><ServiceCard s={s} /></Reveal>))}
+            </div>
+          </>)}
         </div>
       </section>
       <section className="bg-white py-20">

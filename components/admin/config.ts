@@ -88,7 +88,7 @@ export const RESOURCES: Record<string, ResourceConfig> = {
     required: ["title", "category"],
     defaults: { title: "", category: "Cold Storage", image: "", span: "", is_published: true },
     fields: [
-      T("title", "Project title"), T("category", "Category", "jaise Cold Storage, Industrial, Commercial, HVAC - nayi category likhoge to filter me add ho jayegi"),
+      T("title", "Project title"), T("category", "Category", "jaise Cold Storage, Industrial, Commercial - nayi category likhoge to filter me add ho jayegi"),
       IMG("image", "Image"),
       { key: "span", label: "Tile size (All view me)", type: "select", options: [
         { value: "", label: "Normal" }, { value: "sm:col-span-2", label: "Wide" }, { value: "sm:col-span-2 sm:row-span-2", label: "Big (wide + tall)" }] },

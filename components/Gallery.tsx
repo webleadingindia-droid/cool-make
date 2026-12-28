@@ -26,7 +26,7 @@ export default function Gallery() {
         <Reveal className="mx-auto max-w-3xl text-center">
           <span className="eyebrow">Gallery</span>
           <h2 className="h2">Installation &amp; Work Gallery</h2>
-          <p className="mt-4 text-white/65">Cold storage, industrial refrigeration, HVAC, cooling equipment and maintenance work.</p>
+          <p className="mt-4 text-white/65">Cold storage, industrial refrigeration, cooling equipment and maintenance work.</p>
         </Reveal>
         <div className="mt-14 columns-1 gap-5 sm:columns-2 lg:columns-3 xl:columns-4">
           {galleryImages.map((g, i) => (

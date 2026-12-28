@@ -22,7 +22,7 @@ export default function About() {
           <span className="eyebrow">About COLD MAKE</span>
           <h2 className="h2">Your Trusted Partner for Industrial Cooling Solutions</h2>
           <p className="mt-5 leading-relaxed text-muted">
-            COLD MAKE focuses on refrigeration, cold storage, cooling systems and HVAC solutions for businesses and industries. From industrial cooling and commercial refrigeration to cold storage systems, we help you plan, install and maintain the right setup for your requirements.
+            COLD MAKE focuses on refrigeration, cold storage, cooling systems and air conditioning solutions for businesses and industries. From industrial cooling and commercial refrigeration to cold storage systems, we help you plan, install and maintain the right setup for your requirements.
           </p>
           <p className="mt-4 leading-relaxed text-muted">
             We support customized cooling requirements with installation, maintenance and dependable technical support, so your operation can keep its temperature-sensitive products and spaces under control.

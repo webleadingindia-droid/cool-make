@@ -1,12 +1,11 @@
 // Generic category labels only. Replace with real project details when available.
-export type Category = "Cold Storage" | "Industrial" | "Commercial" | "HVAC";
+export type Category = "Cold Storage" | "Industrial" | "Commercial";
 export type Project = { title: string; category: Category; image: string; span: string };
-export const projectFilters: ("All" | Category)[] = ["All", "Cold Storage", "Industrial", "Commercial", "HVAC"];
+export const projectFilters: ("All" | Category)[] = ["All", "Cold Storage", "Industrial", "Commercial"];
 export const projects: Project[] = [
   { title: "Cold Storage Facilities", category: "Cold Storage", image: "/images/cold-storage.jpg", span: "sm:col-span-2 sm:row-span-2" },
   { title: "Industrial Refrigeration", category: "Industrial", image: "/images/industrial.jpg", span: "" },
   { title: "Commercial Cooling", category: "Commercial", image: "/images/commercial.jpg", span: "" },
-  { title: "HVAC Installations", category: "HVAC", image: "/images/hvac.jpg", span: "sm:col-span-2" },
   { title: "Warehouse Cooling", category: "Cold Storage", image: "/images/warehouse-cooling.jpg", span: "" },
   { title: "Refrigeration Systems", category: "Industrial", image: "/images/systems.jpg", span: "" },
 ];
@@ -39,7 +38,6 @@ export const galleryImages = [
   { src: "/images/work-13.jpg", alt: "Two-fan evaporator", h: "aspect-[4/3]" },
   { src: "/images/cold-storage.jpg", alt: "Cold storage installation", h: "aspect-[4/5]" },
   { src: "/images/industrial.jpg", alt: "Industrial refrigeration unit", h: "aspect-[4/3]" },
-  { src: "/images/hvac.jpg", alt: "HVAC rooftop system", h: "aspect-square" },
   { src: "/images/chillers.jpg", alt: "Cooling equipment", h: "aspect-[4/3]" },
   { src: "/images/equipment.jpg", alt: "Technical installation work", h: "aspect-[4/5]" },
   { src: "/images/maintenance.jpg", alt: "Refrigeration maintenance", h: "aspect-square" },

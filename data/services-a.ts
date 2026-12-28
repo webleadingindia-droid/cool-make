@@ -97,30 +97,6 @@ export const servicesA: Service[] = [
     ]
   },
   {
-    slug: "hvac-installation", title: "HVAC Installation", icon: "Wind", image: "/images/hvac.jpg",
-    short: "Installation of heating, ventilation and air conditioning systems for commercial and industrial buildings.",
-    metaTitle: "HVAC Installation for Commercial & Industrial Buildings – COLD MAKE",
-    metaDescription: "HVAC installation services for commercial and industrial buildings: air conditioning, ventilation and ducting systems planned, installed and supported by COLD MAKE.",
-    intro: [
-      "HVAC systems control temperature, ventilation and air quality inside a building. In commercial and industrial spaces, a well-designed HVAC installation supports comfort, productivity and equipment protection, while a poorly planned one leads to uneven cooling and high energy use. COLD MAKE supports HVAC installation for businesses that need dependable, properly commissioned systems.",
-      "We begin with how your building is used, covering occupancy, equipment heat, layout and ventilation needs. From there we can discuss suitable system types and their installation, including ducting, ventilation arrangements, controls and commissioning, so that the finished system performs as intended."
-    ],
-    offerings: ["Air conditioning and ventilation system installation", "Ducting layout and installation", "Installation of packaged, split and central systems", "Controls and thermostat setup", "Testing, balancing and commissioning", "Handover and maintenance planning"],
-    applications: ["Offices and commercial complexes", "Showrooms and retail stores", "Hotels and hospitality spaces", "Factories and production halls", "Hospitals, clinics and labs"],
-    planning: ["Building size, orientation and layout", "Occupancy and equipment heat load", "Fresh air and ventilation requirements", "Energy efficiency and running cost considerations"],
-    benefits: [
-      { t: "Comfortable, even cooling", d: "Planning helps distribute air properly throughout the space." },
-      { t: "Properly commissioned", d: "Systems are tested and set up before handover." },
-      { t: "Energy-aware choices", d: "System selection takes running cost into account." },
-      { t: "Ongoing service available", d: "Maintenance and AMC options follow the installation." }
-    ],
-    faqs: [
-      { q: "Do you install both air conditioning and ventilation?", a: "Yes. HVAC covers heating, ventilation and air conditioning, and we discuss the combination your space needs." },
-      { q: "Can HVAC be installed in an operating building?", a: "In many cases yes, with planning to limit disruption. We discuss the schedule with you." },
-      { q: "Is a site visit required?", a: "A site assessment is usually the best way to give an accurate recommendation." }
-    ]
-  },
-  {
     slug: "air-conditioning-installation", title: "Air Conditioning Installation", icon: "AirVent", image: "/images/ac-install.jpg",
     short: "Professional installation of air conditioning systems sized to suit your space and usage.",
     metaTitle: "Air Conditioning Installation for Homes, Offices & Commercial Spaces – COLD MAKE",

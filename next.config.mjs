@@ -4,6 +4,10 @@ const supabaseHost = (() => {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Hataye gaye service page ka purana link Services page par bhejta hai
+  async redirects() {
+    return [{ source: "/services/hvac-installation", destination: "/services", permanent: true }];
+  },
   images: {
     dangerouslyAllowSVG: true,
     contentDispositionType: "attachment",

@@ -9,8 +9,8 @@ export const industrySeo: Record<string, IndustrySeo> = {
     faqs: [{ q: "What is the difference between a cold room and a blast freezer?", a: "A cold room holds product that is already cold. A blast freezer removes heat rapidly from fresh or cooked food, so it needs far higher cooling capacity and airflow." }, { q: "How is cold room capacity calculated?", a: "It depends on room size, panel thickness, product load, target temperature, door openings and ambient conditions." }],
   },
   pharmaceutical: {
-    metaTitle: "Pharmaceutical Cold Storage & HVAC Solutions | COLD MAKE",
-    metaDescription: "Pharma cold rooms, temperature monitoring, HVAC and maintenance support for medicines, vaccines and samples that need stable storage conditions.",
+    metaTitle: "Pharmaceutical Cold Storage Solutions | COLD MAKE",
+    metaDescription: "Pharma cold rooms, temperature monitoring, air conditioning and maintenance support for medicines, vaccines and samples that need stable storage conditions.",
     temperature: "Many vaccines and biological products are stored at 2°C to 8°C, some materials at -20°C or lower, and controlled room temperature products commonly at 20°C to 25°C. Always follow the storage condition on the product label.",
     planning: "Stability matters as much as temperature. Consider standby refrigeration units, power backup, data logging, high and low temperature alarms and temperature mapping of the room. Discuss your regulatory and documentation requirements before design.",
     faqs: [{ q: "Why is a standby unit recommended for pharma cold rooms?", a: "If one refrigeration unit fails, the standby unit can take over and reduce the risk of stock loss." }, { q: "What is temperature mapping?", a: "It records temperatures at several points in a storage area to find warm or cold spots before stock is placed there." }],
@@ -23,7 +23,7 @@ export const industrySeo: Record<string, IndustrySeo> = {
     faqs: [{ q: "Can one cold room store both paneer and ice cream?", a: "No. They need very different temperatures, so use separate chilled and frozen rooms." }, { q: "How often should dairy refrigeration be serviced?", a: "Regular planned servicing is advised, with more frequent checks during summer when the system works harder." }],
   },
   "hospitality-hotels": {
-    metaTitle: "Hotel Refrigeration, Cold Rooms & HVAC Solutions | COLD MAKE",
+    metaTitle: "Hotel Refrigeration, Cold Rooms & AC Solutions | COLD MAKE",
     metaDescription: "Walk-in cold rooms, freezers, air conditioning and AMC support for hotels, resorts and banquet facilities with round-the-clock cooling needs.",
     temperature: "Hotel kitchens commonly use chiller rooms at 1°C to 4°C for dairy, vegetables and prepared food, and freezer rooms at around -18°C for meat, seafood and frozen items.",
     planning: "Size storage for banquet and wedding season peaks, not only average days. Consider low-noise outdoor unit placement away from guest rooms, energy use and service access that does not disturb guests.",
@@ -59,7 +59,7 @@ export const industrySeo: Record<string, IndustrySeo> = {
   },
   manufacturing: {
     metaTitle: "Industrial Chillers & Process Cooling for Manufacturing | COLD MAKE",
-    metaDescription: "Industrial chillers, process cooling, HVAC and preventive maintenance for manufacturing plants where temperature affects output and quality.",
+    metaDescription: "Industrial chillers, process cooling and preventive maintenance for manufacturing plants where temperature affects output and quality.",
     temperature: "Required temperatures differ widely by process. Chilled water systems often supply water at about 7°C to 12°C, while some processes need warmer or much colder cooling.",
     planning: "Share your heat load, required water temperature and flow, running hours and site ambient temperature. Water quality, pump selection and standby capacity also matter.",
     faqs: [{ q: "Air-cooled or water-cooled chiller: which is better?", a: "Air-cooled units are simpler to install. Water-cooled units can be more efficient at larger capacities but need a cooling tower and water treatment." }, { q: "Why is preventive maintenance important?", a: "It catches leaks, fouled coils and electrical faults early and helps avoid unplanned production stops." }],

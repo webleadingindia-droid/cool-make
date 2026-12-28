@@ -17,7 +17,7 @@ const scenes = {
   chiller: () => `<rect x="0" y="600" width="1200" height="200" fill="#041f22"/><rect x="120" y="340" width="960" height="260" rx="14" fill="#cbd8e6"/><rect x="120" y="340" width="960" height="40" rx="14" fill="#9fb4c9"/>
     ${[0,1,2,3].map(i=>fan(250+i*233,470,80)).join("")}<rect x="120" y="580" width="960" height="30" fill="#0B3E44"/>
     <path d="M100 300 H1100" stroke="#14B8A6" stroke-width="14"/><path d="M100 270 H1100" stroke="#5eead4" stroke-width="10"/>`,
-  hvac: () => `<rect x="0" y="560" width="1200" height="240" fill="#041f22"/><rect x="180" y="330" width="420" height="230" rx="10" fill="#d4dfeb"/>${fan(390,440,70)}
+  units: () => `<rect x="0" y="560" width="1200" height="240" fill="#041f22"/><rect x="180" y="330" width="420" height="230" rx="10" fill="#d4dfeb"/>${fan(390,440,70)}
     <rect x="680" y="380" width="340" height="180" rx="10" fill="#bccbdb"/>${fan(850,470,56)}<path d="M600 440 H680" stroke="#14B8A6" stroke-width="22"/><path d="M180 400 H60 V230 H400" stroke="#5eead4" stroke-width="24" fill="none"/>
     <path d="M1020 470 H1130 V230 H820" stroke="#5eead4" stroke-width="24" fill="none"/>`,
   ac: () => `<rect x="0" y="0" width="1200" height="800" fill="#0B3E44" opacity=".35"/><rect x="200" y="220" width="800" height="190" rx="34" fill="#f1f6fb"/><rect x="230" y="360" width="740" height="26" rx="13" fill="#c9d7e5"/><circle cx="900" cy="290" r="9" fill="#14B8A6"/>
@@ -37,8 +37,8 @@ const make = (name, scene, p) => {
 const list = [
   ["hero","warehouse",0],["about","coldroom",1],
   ["cold-storage","warehouse",1],["cold-room","coldroom",0],["commercial","shelves",2],["industrial","rack",0],
-  ["hvac","hvac",1],["ac-install","ac",0],["ac-repair","ac",2],["equipment","rack",1],
-  ["maintenance","chiller",2],["amc","hvac",2],["chillers","chiller",0],["custom","coldroom",2],
+  ["ac-install","ac",0],["ac-repair","ac",2],["equipment","rack",1],
+  ["maintenance","chiller",2],["amc","units",2],["chillers","chiller",0],["custom","coldroom",2],
   ["warehouse-cooling","warehouse",2],["logistics","truck",0],["systems","chiller",1],["shelves","shelves",0],
 ];
 for (const [n, s, p] of list) make(n, s, p);

@@ -76,10 +76,10 @@ export const servicesB: Service[] = [
     slug: "annual-maintenance-contracts", title: "Annual Maintenance Contracts (AMC)", icon: "CalendarCheck", image: "/images/amc.jpg",
     short: "Scheduled maintenance plans for your cooling and refrigeration equipment, structured around your requirements.",
     metaTitle: "Annual Maintenance Contracts (AMC) for Refrigeration & AC – COLD MAKE",
-    metaDescription: "Annual Maintenance Contracts (AMC) for refrigeration, cold storage, HVAC and air conditioning. Scheduled servicing plans from COLD MAKE tailored to your equipment.",
+    metaDescription: "Annual Maintenance Contracts (AMC) for refrigeration, cold storage and air conditioning. Scheduled servicing plans from COLD MAKE tailored to your equipment.",
     intro: [
       "An Annual Maintenance Contract (AMC) gives your cooling and refrigeration equipment regular, planned attention throughout the year. Instead of reacting to breakdowns, you agree a service schedule in advance, which makes maintenance costs easier to plan and helps keep equipment in good working order.",
-      "COLD MAKE structures AMC discussions around your equipment, usage and expectations. The scope, visit frequency and coverage are agreed in writing, so both sides know exactly what to expect. AMC can apply to cold rooms, cold storage, commercial refrigeration, HVAC and air conditioning systems."
+      "COLD MAKE structures AMC discussions around your equipment, usage and expectations. The scope, visit frequency and coverage are agreed in writing, so both sides know exactly what to expect. AMC can apply to cold rooms, cold storage, commercial refrigeration and air conditioning systems."
     ],
     offerings: ["Scheduled preventive maintenance visits", "Inspection and performance reports as agreed", "Cleaning and routine parts checks", "Defined scope for repairs and parts, as agreed", "Support channel for breakdown calls", "Contracts tailored to equipment type and quantity"],
     applications: ["Cold storage and cold rooms", "Commercial refrigeration in hotels and restaurants", "Supermarkets and retail chains", "Offices and commercial AC systems", "Industrial and process cooling equipment"],
@@ -102,11 +102,11 @@ export const servicesB: Service[] = [
     metaTitle: "Industrial Chillers & Cooling Systems | Installation & Service – COLD MAKE",
     metaDescription: "Industrial chiller and cooling system solutions: selection, installation, commissioning and maintenance of chillers for process cooling and large-scale air conditioning.",
     intro: [
-      "Chillers remove heat from a liquid, usually water or a water-glycol mixture, which is then circulated to cool processes, machinery or entire buildings. They are central to many industrial processes and large HVAC installations. COLD MAKE supports businesses with industrial chiller and cooling system solutions, from selection to installation and long-term maintenance.",
+      "Chillers remove heat from a liquid, usually water or a water-glycol mixture, which is then circulated to cool processes, machinery or entire buildings. They are central to many industrial processes and large air conditioning installations. COLD MAKE supports businesses with industrial chiller and cooling system solutions, from selection to installation and long-term maintenance.",
       "Choosing a chiller means balancing capacity, temperature requirement, space, power and water availability. We discuss these with you, along with piping, pumps, controls and heat rejection, so the complete system works together. After installation, regular maintenance keeps the chiller efficient and reliable."
     ],
     offerings: ["Chiller system selection discussions", "Installation of chillers, pumps and piping", "Chilled water circuit and control setup", "Commissioning and performance verification", "Preventive maintenance and servicing", "Repair and retrofit support"],
-    applications: ["Plastics, packaging and manufacturing", "Food, beverage and dairy processing", "Pharmaceutical and chemical plants", "Large commercial HVAC systems", "Hospitals and data-heavy facilities"],
+    applications: ["Plastics, packaging and manufacturing", "Food, beverage and dairy processing", "Pharmaceutical and chemical plants", "Large commercial air conditioning systems", "Hospitals and data-heavy facilities"],
     planning: ["Cooling capacity and required temperature", "Air-cooled or water-cooled arrangement", "Space, power and water availability", "Redundancy and continuity needs"],
     benefits: [
       { t: "Complete-system view", d: "Chiller, piping, pumps and controls are considered together." },

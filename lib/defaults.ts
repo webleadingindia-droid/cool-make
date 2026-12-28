@@ -18,19 +18,19 @@ export const DEFAULT_SETTINGS: Settings = {
     copyright: "Copyright © 2026 COLD MAKE. All Rights Reserved.",
   },
   seo: {
-    title: "Cold Make | Industrial Refrigeration, Cold Storage & HVAC Solutions",
+    title: "Cold Make | Industrial Refrigeration & Cold Storage Solutions",
     description:
-      "Cold Make provides cold storage, industrial refrigeration, commercial cooling, HVAC installation, and maintenance solutions for businesses and industries.",
+      "Cold Make provides cold storage, industrial refrigeration, commercial cooling, air conditioning, and maintenance solutions for businesses and industries.",
     ogImage: "/images/hero.jpg",
     themeColor: "#062C30",
   },
   nav: { items: NAV.map((n) => ({ label: n.label, href: n.href })) },
   hero: {
-    eyebrow: "Industrial Refrigeration · Cold Storage · HVAC",
+    eyebrow: "Industrial Refrigeration · Cold Storage · Air Conditioning",
     titleStart: "Advanced Cold Storage",
     titleHighlight: "& Cooling",
     titleEnd: "Solutions",
-    text: "Reliable Industrial Refrigeration, Cold Storage & HVAC Solutions Engineered for Your Business.",
+    text: "Reliable Industrial Refrigeration & Cold Storage Solutions Engineered for Your Business.",
     image: "/images/hero.jpg",
     imageAlt: "Cold storage warehouse with refrigeration infrastructure",
     primaryLabel: "Explore Our Services",
@@ -50,7 +50,7 @@ export const DEFAULT_SETTINGS: Settings = {
     eyebrow: "About COLD MAKE",
     title: "Your Trusted Partner for Industrial Cooling Solutions",
     paragraphs: [
-      "COLD MAKE focuses on refrigeration, cold storage, cooling systems and HVAC solutions for businesses and industries. From industrial cooling and commercial refrigeration to cold storage systems, we help you plan, install and maintain the right setup for your requirements.",
+      "COLD MAKE focuses on refrigeration, cold storage, cooling systems and air conditioning solutions for businesses and industries. From industrial cooling and commercial refrigeration to cold storage systems, we help you plan, install and maintain the right setup for your requirements.",
       "We support customized cooling requirements with installation, maintenance and dependable technical support, so your operation can keep its temperature-sensitive products and spaces under control.",
     ],
     blocks: [
@@ -102,13 +102,13 @@ export const DEFAULT_SETTINGS: Settings = {
   page_about: {
     metaTitle: "About COLD MAKE | Industrial Refrigeration & Cooling Partner",
     metaDescription:
-      "Learn about COLD MAKE: a refrigeration, cold storage, HVAC and cooling solutions provider focused on customized systems, installation, maintenance and technical support.",
+      "Learn about COLD MAKE: a refrigeration, cold storage and cooling solutions provider focused on customized systems, installation, maintenance and technical support.",
     eyebrow: "About Us",
     title: "About COLD MAKE",
     text: "A refrigeration, cold storage and cooling solutions provider focused on practical, well-installed systems and dependable support.",
     whatWeDoTitle: "What We Do",
     whatWeDoText:
-      "COLD MAKE works across the full lifecycle of cooling and refrigeration systems: understanding your requirement, planning the right solution, installing and commissioning it, and supporting it through maintenance. Our services cover [cold storage](/services/cold-storage-solutions), [cold rooms](/services/cold-room-installation), [commercial refrigeration](/services/commercial-refrigeration), [industrial cooling](/services/industrial-cooling-systems), [HVAC](/services/hvac-installation), air conditioning, chillers and [annual maintenance contracts](/services/annual-maintenance-contracts).",
+      "COLD MAKE works across the full lifecycle of cooling and refrigeration systems: understanding your requirement, planning the right solution, installing and commissioning it, and supporting it through maintenance. Our services cover [cold storage](/services/cold-storage-solutions), [cold rooms](/services/cold-room-installation), [commercial refrigeration](/services/commercial-refrigeration), [industrial cooling](/services/industrial-cooling-systems), air conditioning, chillers and [annual maintenance contracts](/services/annual-maintenance-contracts).",
     approachTitle: "Our Approach",
     approachText:
       "Every facility and business is different. We begin by understanding what you are cooling, how your operation runs and what constraints you have. We then discuss options in clear technical language, so you can make informed decisions. Our focus is on well-matched equipment, careful installation and maintenance that keeps systems performing.",
@@ -117,12 +117,12 @@ export const DEFAULT_SETTINGS: Settings = {
     processButton: "Explore Our Services",
   },
   page_services: {
-    metaTitle: "Refrigeration, Cold Storage & HVAC Services | COLD MAKE",
+    metaTitle: "Refrigeration & Cold Storage Services | COLD MAKE",
     metaDescription:
-      "Explore COLD MAKE services: cold storage, cold room installation, commercial refrigeration, industrial cooling, HVAC, AC installation and repair, chillers and AMC.",
+      "Explore COLD MAKE services: cold storage, cold room installation, commercial refrigeration, industrial cooling, AC installation and repair, chillers and AMC.",
     eyebrow: "Our Services",
     title: "Comprehensive Cooling & Refrigeration Services",
-    text: "Cold storage, refrigeration, HVAC, air conditioning and maintenance solutions for businesses and industries.",
+    text: "Cold storage, refrigeration, air conditioning and maintenance solutions for businesses and industries.",
     intro:
       "COLD MAKE offers core services covering the full life of a cooling system: planning, installation, commissioning and maintenance. Choose a service below for detailed information, typical applications and what we consider when planning your project.",
     processEyebrow: "Process",
@@ -138,7 +138,7 @@ export const DEFAULT_SETTINGS: Settings = {
     extra: [
       {
         h: "Cooling designed around your industry",
-        p: "A dairy, a pharmacy store and a manufacturing plant all need cooling, but not the same cooling. Temperature range, humidity, product load, door openings and running hours change the choice of cold room panels, compressors, evaporators and controls.\n\nCOLD MAKE discusses cold storage, cold room installation, industrial chillers, commercial refrigeration, HVAC and annual maintenance for food processing, pharmaceutical, dairy, hospitality, retail, warehousing, logistics and manufacturing businesses.",
+        p: "A dairy, a pharmacy store and a manufacturing plant all need cooling, but not the same cooling. Temperature range, humidity, product load, door openings and running hours change the choice of cold room panels, compressors, evaporators and controls.\n\nCOLD MAKE discusses cold storage, cold room installation, industrial chillers, commercial refrigeration and annual maintenance for food processing, pharmaceutical, dairy, hospitality, retail, warehousing, logistics and manufacturing businesses.",
       },
       {
         h: "What to share for a quotation",
@@ -147,9 +147,9 @@ export const DEFAULT_SETTINGS: Settings = {
     ],
   },
   page_projects: {
-    metaTitle: "Projects | Cold Storage, Industrial & HVAC Work – COLD MAKE",
+    metaTitle: "Projects | Cold Storage & Industrial Work – COLD MAKE",
     metaDescription:
-      "Project categories handled by COLD MAKE: cold storage facilities, industrial refrigeration, commercial cooling, HVAC installations, warehouse cooling and refrigeration systems.",
+      "Project categories handled by COLD MAKE: cold storage facilities, industrial refrigeration, commercial cooling, air conditioning, warehouse cooling and refrigeration systems.",
     eyebrow: "Projects",
     title: "Our Featured Projects",
     text: "Project categories we work in. Detailed case studies can be added as your portfolio grows.",
@@ -157,15 +157,15 @@ export const DEFAULT_SETTINGS: Settings = {
   page_gallery: {
     metaTitle: "Installation & Work Gallery | COLD MAKE",
     metaDescription:
-      "Gallery of cold storage, industrial refrigeration, HVAC, cooling equipment, installation and maintenance work by COLD MAKE.",
+      "Gallery of cold storage, industrial refrigeration, cooling equipment, installation and maintenance work by COLD MAKE.",
     eyebrow: "Gallery",
     title: "Installation & Work Gallery",
-    text: "Cold storage, industrial refrigeration, HVAC, cooling equipment and maintenance work.",
+    text: "Cold storage, industrial refrigeration, cooling equipment and maintenance work.",
   },
   page_faq: {
-    metaTitle: "FAQs | Refrigeration, Cold Storage & HVAC Questions – COLD MAKE",
+    metaTitle: "FAQs | Refrigeration, Cold Storage Questions – COLD MAKE",
     metaDescription:
-      "Answers to common questions about COLD MAKE cold storage, industrial and commercial refrigeration, HVAC, maintenance, quotations and contact.",
+      "Answers to common questions about COLD MAKE cold storage, industrial and commercial refrigeration, maintenance, quotations and contact.",
     eyebrow: "FAQ",
     title: "Frequently Asked Questions",
     text: "",
@@ -173,7 +173,7 @@ export const DEFAULT_SETTINGS: Settings = {
   page_contact: {
     metaTitle: "Contact COLD MAKE | Get a Quote for Refrigeration & Cooling",
     metaDescription:
-      "Contact COLD MAKE for cold storage, industrial refrigeration, HVAC and cooling solutions. Call, email or send an enquiry.",
+      "Contact COLD MAKE for cold storage, industrial refrigeration and cooling solutions. Call, email or send an enquiry.",
     eyebrow: "Contact",
     title: "Let's Discuss Your Project",
     text: "Share your refrigeration and cooling requirements and our team will get back to you.",
@@ -183,7 +183,7 @@ export const DEFAULT_SETTINGS: Settings = {
     successMessage: "Thank you! Your enquiry has been received. Our team will contact you shortly.",
   },
   footer: {
-    description: "Industrial refrigeration, cold storage, HVAC and cooling solutions for businesses and industries.",
+    description: "Industrial refrigeration, cold storage and cooling solutions for businesses and industries.",
     quickLinks: [
       { label: "Home", href: "/" },
       { label: "About Us", href: "/about" },
@@ -199,7 +199,6 @@ export const DEFAULT_SETTINGS: Settings = {
       { label: "Cold Room Installation", href: "/services/cold-room-installation" },
       { label: "Industrial Refrigeration", href: "/services/industrial-cooling-systems" },
       { label: "Commercial Cooling", href: "/services/commercial-refrigeration" },
-      { label: "HVAC Solutions", href: "/services/hvac-installation" },
       { label: "Maintenance Services", href: "/services/refrigeration-system-maintenance" },
       { label: "AMC Plans", href: "/services/annual-maintenance-contracts" },
     ],
@@ -219,7 +218,7 @@ export const DEFAULT_SETTINGS: Settings = {
     metaTitle: "Terms & Conditions | Cold Make",
     title: "Terms & Conditions",
     sections: [
-      { h: "", p: "By using this website you agree to these terms. The website provides general information about COLD MAKE's refrigeration, cold storage and HVAC services." },
+      { h: "", p: "By using this website you agree to these terms. The website provides general information about COLD MAKE's refrigeration and cold storage services." },
       { h: "Information", p: "Content on this site is for general information and does not constitute a quotation or contract. Services, specifications and availability are confirmed only through a written quotation or agreement." },
       { h: "Images", p: "Illustrations on this site are representative graphics and may not depict actual projects." },
       { h: "Contact", p: "For any questions, reach us at {email} or {phone}." },
