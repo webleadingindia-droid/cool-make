@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState, type FormEvent } from "react";
-import { Phone, Mail, MessageCircle, Send } from "lucide-react";
+import { Phone, Mail, MessageCircle, Send, MapPin } from "lucide-react";
 import { phoneHref, whatsappLink } from "@/lib/site";
 import type { Settings } from "@/lib/types";
 import Reveal from "./Reveal";
@@ -91,6 +91,7 @@ export default function ContactSection({ general, content, services }: Props) {
             <ul className="mt-8 space-y-5">
               <li className="flex items-start gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-brand-bright"><Phone size={20} aria-hidden="true" /></span><span><span className="block text-xs uppercase tracking-widest text-white/50">Phone</span><a href={phoneHref(general.phone)} className="font-semibold hover:text-brand-bright">{general.phone}</a></span></li>
               <li className="flex items-start gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-brand-bright"><Mail size={20} aria-hidden="true" /></span><span className="min-w-0"><span className="block text-xs uppercase tracking-widest text-white/50">Email</span><a href={`mailto:${general.email}`} className="break-all font-semibold hover:text-brand-bright">{general.email}</a></span></li>
+              <li className="flex items-start gap-4"><span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-brand-bright"><MapPin size={20} aria-hidden="true" /></span><span><span className="block text-xs uppercase tracking-widest text-white/50">Address</span><span className="font-semibold">{general.address}</span></span></li>
             </ul>
             <div className="mt-9 grid gap-3">
               <a href={phoneHref(general.phone)} className="btn-primary"><Phone size={16} aria-hidden="true" />Call Us</a>

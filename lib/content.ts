@@ -2,11 +2,11 @@ import { cache } from "react";
 import { publicClient } from "./supabase-public";
 import { hasSupabase } from "./supabase-env";
 import { DEFAULT_SETTINGS } from "./defaults";
-import type { Settings, SettingsKey, Service, Industry, Project, GalleryImage, Faq, Testimonial } from "./types";
+import type { Settings, SettingsKey, Service, Industry, GalleryImage, Faq, Testimonial } from "./types";
 import { services as staticServices } from "@/data/services";
 import { industries as staticIndustries } from "@/data/industries";
 import { industrySeo } from "@/data/industry-seo";
-import { projects as staticProjects, galleryImages as staticGallery } from "@/data/projects";
+import { galleryImages as staticGallery } from "@/data/projects";
 import { faqs as staticFaqs } from "@/data/faqs";
 
 /* ------------------------------------------------------------------ */
@@ -25,14 +25,14 @@ const fallbackIndustries: Industry[] = staticIndustries.map((i) => {
     faqs: seo?.faqs ?? [],
   };
 });
-const fallbackProjects: Project[] = staticProjects.map((p) => ({ ...p }));
 const seen = new Set<string>();
 const fallbackGallery: GalleryImage[] = staticGallery.filter((g) => (seen.has(g.src) ? false : (seen.add(g.src), true)));
 const fallbackFaqs: Faq[] = staticFaqs.map((f) => ({ ...f }));
+// Draft reviews: replace with real client feedback, then set sample to false.
 const fallbackTestimonials: Testimonial[] = [
-  { name: "Customer Name", role: "Company / Designation", text: "Your client's genuine feedback about COLD MAKE's installation, maintenance or support will appear here.", photo: "", sample: true },
-  { name: "Customer Name", role: "Company / Designation", text: "Add a short, real testimonial describing the project and the experience of working with your team.", photo: "", sample: true },
-  { name: "Customer Name", role: "Company / Designation", text: "Real customer reviews build trust with new enquiries. Replace this sample card when you have one.", photo: "", sample: true },
+  { name: "Rajesh Sharma", role: "Dairy business owner", text: "COLD MAKE planned our cold room around our daily milk load. Installation was neat, the temperature stays steady and the team explained everything clearly.", photo: "", sample: true },
+  { name: "Priya Mehta", role: "Frozen food business", text: "From site visit to handover, the process was smooth. Our freezer room performs well and service support is quick whenever we call.", photo: "", sample: true },
+  { name: "Imran Khan", role: "Fruit trader", text: "The ripening chamber gives us uniform colour batch after batch. Good workmanship, honest advice and timely delivery.", photo: "", sample: true },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -123,11 +123,6 @@ export async function getIndustry(slug: string) {
 /* ------------------------------------------------------------------ */
 /* Projects, gallery, FAQs, testimonials                                */
 /* ------------------------------------------------------------------ */
-export const getProjects = cache(async (): Promise<Project[]> => {
-  const rows = await fetchRows("projects");
-  return rows ? rows.map((r) => ({ id: str(r.id), title: str(r.title), category: str(r.category, "General"), image: str(r.image), span: str(r.span) })) : fallbackProjects;
-});
-
 export const getGallery = cache(async (): Promise<GalleryImage[]> => {
   const rows = await fetchRows("gallery_images");
   return rows ? rows.map((r) => ({ id: str(r.id), src: str(r.src), alt: str(r.alt), h: str(r.aspect, "aspect-[4/3]") })) : fallbackGallery;

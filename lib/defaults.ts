@@ -13,6 +13,7 @@ export const DEFAULT_SETTINGS: Settings = {
     whatsappNumber: SITE.whatsappNumber,
     whatsappMessage: "Hello COLD MAKE, I would like to enquire about your refrigeration and cooling solutions.",
     email: SITE.email,
+    address: SITE.address,
     url: SITE.url,
     logo: "/images/logo.png",
     copyright: "Copyright © 2026 COLD MAKE. All Rights Reserved.",
@@ -131,28 +132,20 @@ export const DEFAULT_SETTINGS: Settings = {
   page_industries: {
     metaTitle: "Industrial Refrigeration & Cold Storage by Industry | COLD MAKE",
     metaDescription:
-      "COLD MAKE supports food processing, pharmaceutical, dairy, hospitality, restaurants, retail, cold storage, logistics and manufacturing with refrigeration and cooling solutions.",
+      "COLD MAKE supports ice cream, meat and poultry, seafood, dairy, mushroom, fruit and vegetable, banana, flower, potato, frozen food, seed and ready-to-cook food businesses with cold storage and refrigeration.",
     eyebrow: "Industries",
     title: "Refrigeration & Cold Storage Solutions by Industry",
     text: "Cooling and refrigeration support across a wide range of business sectors.",
     extra: [
       {
         h: "Cooling designed around your industry",
-        p: "A dairy, a pharmacy store and a manufacturing plant all need cooling, but not the same cooling. Temperature range, humidity, product load, door openings and running hours change the choice of cold room panels, compressors, evaporators and controls.\n\nCOLD MAKE discusses cold storage, cold room installation, industrial chillers, commercial refrigeration and annual maintenance for food processing, pharmaceutical, dairy, hospitality, retail, warehousing, logistics and manufacturing businesses.",
+        p: "A dairy, a mushroom farm and a seafood unit all need cooling, but not the same cooling. Temperature range, humidity, product load, door openings and running hours change the choice of cold room panels, compressors, evaporators and controls.\n\nCOLD MAKE discusses cold storage, cold room installation, industrial chillers, commercial refrigeration and annual maintenance for food processing, pharmaceutical, dairy, hospitality, retail, warehousing, logistics and manufacturing businesses.",
       },
       {
         h: "What to share for a quotation",
         p: "Tell us the product you store, quantity in tonnes or litres, required temperature, available space, power supply and site location. With these details, the right system size can be discussed accurately.",
       },
     ],
-  },
-  page_projects: {
-    metaTitle: "Projects | Cold Storage & Industrial Work – COLD MAKE",
-    metaDescription:
-      "Project categories handled by COLD MAKE: cold storage facilities, industrial refrigeration, commercial cooling, air conditioning, warehouse cooling and refrigeration systems.",
-    eyebrow: "Projects",
-    title: "Our Featured Projects",
-    text: "Project categories we work in. Detailed case studies can be added as your portfolio grows.",
   },
   page_gallery: {
     metaTitle: "Installation & Work Gallery | COLD MAKE",
@@ -189,7 +182,6 @@ export const DEFAULT_SETTINGS: Settings = {
       { label: "About Us", href: "/about" },
       { label: "Services", href: "/services" },
       { label: "Industries", href: "/industries" },
-      { label: "Projects", href: "/projects" },
       { label: "Gallery", href: "/gallery" },
       { label: "FAQ", href: "/faq" },
       { label: "Contact", href: "/contact" },

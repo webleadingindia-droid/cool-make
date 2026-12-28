@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import Logo from "./Logo";
 import { phoneHref } from "@/lib/site";
 import type { Settings } from "@/lib/types";
@@ -15,6 +15,7 @@ export default function Footer({ general, footer }: { general: Settings["general
           <ul className="space-y-3 text-sm">
             <li><a href={phoneHref(general.phone)} className="flex items-center gap-2 hover:text-brand-bright"><Phone size={16} className="text-brand-bright" aria-hidden="true" />{general.phone}</a></li>
             <li><a href={`mailto:${general.email}`} className="flex items-start gap-2 break-all hover:text-brand-bright"><Mail size={16} className="mt-0.5 shrink-0 text-brand-bright" aria-hidden="true" />{general.email}</a></li>
+            <li className="flex items-start gap-2"><MapPin size={16} className="mt-0.5 shrink-0 text-brand-bright" aria-hidden="true" />{general.address}</li>
           </ul></div>
       </div>
       <div className="border-t border-white/10 py-6"><div className="container-x flex flex-col items-center justify-between gap-3 text-sm sm:flex-row">

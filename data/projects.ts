@@ -1,14 +1,3 @@
-// Generic category labels only. Replace with real project details when available.
-export type Category = "Cold Storage" | "Industrial" | "Commercial";
-export type Project = { title: string; category: Category; image: string; span: string };
-export const projectFilters: ("All" | Category)[] = ["All", "Cold Storage", "Industrial", "Commercial"];
-export const projects: Project[] = [
-  { title: "Cold Storage Facilities", category: "Cold Storage", image: "/images/cold-storage.jpg", span: "sm:col-span-2 sm:row-span-2" },
-  { title: "Industrial Refrigeration", category: "Industrial", image: "/images/industrial.jpg", span: "" },
-  { title: "Commercial Cooling", category: "Commercial", image: "/images/commercial.jpg", span: "" },
-  { title: "Warehouse Cooling", category: "Cold Storage", image: "/images/warehouse-cooling.jpg", span: "" },
-  { title: "Refrigeration Systems", category: "Industrial", image: "/images/systems.jpg", span: "" },
-];
 export const galleryImages = [
   { src: "/images/work-01.jpg", alt: "Condensing units lined up on a rooftop", h: "aspect-[4/5]" },
   { src: "/images/work-02.jpg", alt: "Rooftop outdoor unit installation", h: "aspect-[4/3]" },

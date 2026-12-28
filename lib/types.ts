@@ -32,7 +32,6 @@ export type Industry = {
   faqs: Faq[];
 };
 
-export type Project = { id?: string; title: string; category: string; image: string; span: string };
 export type GalleryImage = { id?: string; src: string; alt: string; h: string };
 export type Testimonial = { id?: string; name: string; role: string; text: string; photo: string; sample: boolean };
 
@@ -47,6 +46,7 @@ export type Settings = {
     whatsappNumber: string;
     whatsappMessage: string;
     email: string;
+    address: string;
     url: string;
     logo: string;
     copyright: string;
@@ -97,7 +97,6 @@ export type Settings = {
     metaTitle: string; metaDescription: string; eyebrow: string; title: string; text: string;
     extra: { h: string; p: string }[];
   };
-  page_projects: { metaTitle: string; metaDescription: string; eyebrow: string; title: string; text: string };
   page_gallery: { metaTitle: string; metaDescription: string; eyebrow: string; title: string; text: string };
   page_faq: { metaTitle: string; metaDescription: string; eyebrow: string; title: string; text: string };
   page_contact: {

@@ -82,19 +82,6 @@ export const RESOURCES: Record<string, ResourceConfig> = {
       LIST("faqs", "FAQs", [T("q", "Question"), TA("a", "Answer", 3)], "FAQ"),
     ],
   },
-  projects: {
-    table: "projects", label: "Projects", singular: "project", titleKey: "title", subtitleKey: "category", imageKey: "image",
-    description: "Projects page ke tiles. Category ke hisaab se filter buttons apne aap ban jate hain.",
-    required: ["title", "category"],
-    defaults: { title: "", category: "Cold Storage", image: "", span: "", is_published: true },
-    fields: [
-      T("title", "Project title"), T("category", "Category", "jaise Cold Storage, Industrial, Commercial - nayi category likhoge to filter me add ho jayegi"),
-      IMG("image", "Image"),
-      { key: "span", label: "Tile size (All view me)", type: "select", options: [
-        { value: "", label: "Normal" }, { value: "sm:col-span-2", label: "Wide" }, { value: "sm:col-span-2 sm:row-span-2", label: "Big (wide + tall)" }] },
-      BOOL("is_published", "Website par dikhao"),
-    ],
-  },
   gallery_images: {
     table: "gallery_images", label: "Gallery", singular: "photo", titleKey: "alt", subtitleKey: "aspect", imageKey: "src", bulkImageKey: "src",
     description: "Gallery page ki photos. Ek saath kai photos upload kar sakte ho.",
@@ -126,7 +113,7 @@ export const SETTINGS_SECTIONS: Partial<Record<SettingsKey, SettingsSection>> = 
     label: "Business info", group: "Site", description: "Phone, email, WhatsApp, logo, website URL. Poori site me yahin se use hota hai.",
     fields: [
       T("name", "Business name"), T("phone", "Phone (display)", "jaise +91 95405 41878"), T("whatsappNumber", "WhatsApp number", "country code ke sath, sirf digits: 919540541878"),
-      TA("whatsappMessage", "WhatsApp default message", 2), T("email", "Email (enquiry isi par dikhega)"),
+      TA("whatsappMessage", "WhatsApp default message", 2), T("email", "Email (enquiry isi par dikhega)"), TA("address", "Office address", 2),
       T("url", "Website URL", "jaise https://www.coldmake.in - SEO/sitemap ke liye zaroori"),
       IMG("logo", "Logo"), T("copyright", "Footer copyright line"),
     ],
@@ -194,7 +181,6 @@ export const SETTINGS_SECTIONS: Partial<Record<SettingsKey, SettingsSection>> = 
     label: "Industries page", group: "Pages", description: "Industries listing page.",
     fields: [...seoFields, ...pageFields, LIST("extra", "Neeche ke text blocks", [T("h", "Heading"), { key: "p", label: "Text (paragraphs ke beech khaali line)", type: "textarea", rows: 5 }], "Block")],
   },
-  page_projects: { label: "Projects page", group: "Pages", description: "Projects page ka heading aur SEO.", fields: [...seoFields, ...pageFields] },
   page_gallery: { label: "Gallery page", group: "Pages", description: "Gallery page ka heading aur SEO.", fields: [...seoFields, ...pageFields] },
   page_faq: { label: "FAQ page", group: "Pages", description: "FAQ page ka heading aur SEO.", fields: [...seoFields, ...pageFields] },
   page_contact: {
